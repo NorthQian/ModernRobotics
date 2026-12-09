@@ -1,3 +1,33 @@
+# 《现代机器人学：力学、规划与控制》代码库
+
+此仓库配套 Kevin Lynch 和 Frank Park 的[《现代机器人学：力学、规划与控制》](http://modernrobotics.org)（剑桥大学出版社，2017）。[用户手册](/doc/MRlib.pdf)位于 doc 目录，并以 MATLAB 语法提供函数概览。
+
+- [Python 使用说明](packages/Python/README.md)
+- [MATLAB 使用说明与函数索引](packages/MATLAB/README.md)
+- [Mathematica 使用说明](packages/Mathematica/README.md)
+
+每个函数的源码注释给出所需输入、用法示例和预期输出。函数按教材首次介绍的章节组织。用户手册省略了向量范数、归一化、近零判断、矩阵乘法和求逆等基础操作。代码以易读和教学为目标，便于理解教材概念，效率和健壮性未作专门优化。
+
+## 社区实现
+
+- [C++ 版](https://github.com/Le0nX/ModernRoboticsCpp)
+- [Julia 版](https://github.com/ferrolho/ModernRoboticsBook.jl)
+- [Nim 版](https://github.com/Nimbotics/ModernRoboticsNim)
+- [基于 PyTorch 的 Python 版](https://github.com/Agaggar/PyTorch_MR/tree/master/packages/Python/modern_robotics/pytorch_mr)
+- [Rust 版](https://crates.io/crates/modern_robotics_rust)
+
+## 基于本库的项目
+
+- KinematicsFromDescriptionTool 使用 ROS 和 Python 3，从 URDF 或 `robot_description` 参数计算运动学输入。[项目地址](https://github.com/Interbotix/kinematics_from_description)
+- mr_urdf_loader 生成运动学和动力学所需的 `M`、`Slist`、`Blist`、`Mlist` 和 `Glist`，并提供基于 PyBullet 的 UR5 仿真。[项目地址](https://github.com/tjdalsckd/mr_urdf_loader)
+- tf_rbdl 使用 TensorFlow 重构 Python 版本。[项目地址](https://github.com/junhyeokahn/tf_rbdl#tf_rbdl)
+
+欢迎贡献。上述第三方项目的可靠性由其维护者负责。
+
+---
+
+**英文原版 / Original English**
+
 # Modern Robotics:  Mechanics, Planning, and Control
 # Code Library
 

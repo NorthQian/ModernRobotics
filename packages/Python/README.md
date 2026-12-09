@@ -1,3 +1,40 @@
+# Python 版 modern_robotics 使用说明
+
+请先安装 `numpy`。
+
+## 安装
+
+推荐使用 pip。若缺少 pip，可查看[安装说明](https://pip.pypa.io/en/stable/installing/)。
+
+```shell
+pip install modern_robotics
+```
+
+也可下载源码，在软件包目录中依次执行 `python setup.py build` 与 `python setup.py install`。
+
+## 导入与使用
+
+在每个使用该包的程序中执行 `import modern_robotics as mr`。例如，`help(mr.RotInv)` 可查看旋转矩阵求逆的说明和示例。以下完整程序构造旋转矩阵并打印其逆。
+
+```python
+import modern_robotics as mr
+import numpy as np
+
+R = np.array([[0, 0, 1],
+              [1, 0, 0],
+              [0, 1, 0]])
+invR = mr.RotInv(R)
+print(invR)
+```
+
+## 直接使用本地包
+
+可将下载的包放在工作目录中直接导入。更换工作目录时，需要让本地包在新位置仍可被 Python 找到。
+
+---
+
+**英文原版 / Original English**
+
 # "modern_robotics" Python Package Instructions #
 
 ## Dependency Requirement

@@ -1,3 +1,50 @@
+# Mathematica 版 ModernRobotics 使用说明
+
+## 通过 Mathematica 界面安装
+
+1. 下载软件包，选择 `File -> Install...`（文件 → 安装）。
+2. 安装类型选 `Package`，来源选 `From File...`。
+3. 选中 `ModernRobotics.m`，将安装名称设为 `ModernRobotics`。
+4. 选择仅为当前用户或为所有用户安装。后者可能需要管理员权限。点击 `OK`。
+
+安装后可在任意位置的笔记本中加载该包。
+
+## 手动安装
+
+将 `ModernRobotics.m` 复制到 `$MATHPATH/Applications/ModernRobotics/`。在 Mathematica 中查看 `$Path` 确认目录。常见的基路径如下。
+
+- macOS：`~/Library/Mathematica/`
+- Debian Linux：`~/.Mathematica/`
+- Windows：`%APPDATA%\Mathematica\`
+
+## 加载与使用
+
+每个使用该包的笔记本都需先加载。随后可以用 `?RotInv` 查看函数说明和示例，并运行旋转矩阵求逆示例。
+
+```mathematica
+<<ModernRobotics`
+?RotInv
+invR = RotInv[{{0,0,1},{1,0,0},{0,1,0}}]
+```
+
+## 直接使用本地文件
+
+在每个需要使用此包的笔记本中，把工作目录设为包含 `ModernRobotics.m` 的目录，然后执行上述加载命令。
+
+```mathematica
+SetDirectory["<ModernRobotics.m 所在目录>"]
+```
+
+如果包文件与笔记本同目录，可执行 `SetDirectory[NotebookDirectory[]]`。
+
+## 卸载
+
+从 `$MATHPATH/Applications/ModernRobotics/` 删除已安装的 `ModernRobotics.wl` 或 `ModernRobotics.m`。
+
+---
+
+**英文原版 / Original English**
+
 # "ModernRobotics" Mathematica Package Instructions #
 
 ## Installing the Package ##
